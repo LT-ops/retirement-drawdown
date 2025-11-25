@@ -1,0 +1,354 @@
+[33m[nodemon] 3.1.11[39m
+[33m[nodemon] to restart at any time, enter `rs`[39m
+[33m[nodemon] watching path(s): src/**/*[39m
+[33m[nodemon] watching extensions: ts,tsx,js,jsx[39m
+[32m[nodemon] starting `next dev -p 3000`[39m
+   ▲ Next.js 15.3.5
+   - Local:        http://localhost:3000
+   - Network:      http://192.168.1.194:3000
+
+ ✓ Starting...
+ ✓ Ready in 1270ms
+ ○ Compiling / ...
+ ✓ Compiled / in 1311ms (1846 modules)
+ GET / 200 in 1602ms
+ ✓ Compiled /_not-found in 331ms (1850 modules)
+ GET /api/plsx-market 404 in 426ms
+ GET / 200 in 20ms
+ GET /api/plsx-market 404 in 43ms
+ GET /api/plsx-market 404 in 56ms
+ GET / 200 in 177ms
+ GET /api/plsx-market 404 in 35ms
+ GET /api/plsx-market 404 in 41ms
+ GET /api/plsx-market 404 in 54ms
+ GET /api/plsx-market 404 in 41ms
+ GET /api/plsx-market 404 in 38ms
+ GET /api/plsx-market 404 in 36ms
+ GET /api/plsx-market 404 in 30ms
+ GET /api/plsx-market 404 in 32ms
+ GET /api/plsx-market 404 in 30ms
+ GET /api/plsx-market 404 in 26ms
+ GET /api/plsx-market 404 in 37ms
+ GET /api/plsx-market 404 in 31ms
+ GET /api/plsx-market 404 in 39ms
+ GET /api/plsx-market 404 in 32ms
+ GET /api/plsx-market 404 in 43ms
+ GET /api/plsx-market 404 in 29ms
+ GET /api/plsx-market 404 in 28ms
+ GET /api/plsx-market 404 in 35ms
+ GET /api/plsx-market 404 in 32ms
+ GET /api/plsx-market 404 in 31ms
+ GET /api/plsx-market 404 in 31ms
+ GET /api/plsx-market 404 in 31ms
+ GET /api/plsx-market 404 in 31ms
+ GET /api/plsx-market 404 in 31ms
+ GET /api/plsx-market 404 in 29ms
+ GET /api/plsx-market 404 in 31ms
+ GET /api/plsx-market 404 in 26ms
+ GET /api/plsx-market 404 in 32ms
+ GET /api/plsx-market 404 in 30ms
+ GET /api/plsx-market 404 in 30ms
+ GET /api/plsx-market 404 in 32ms
+ GET /api/plsx-market 404 in 31ms
+ GET /api/plsx-market 404 in 31ms
+ GET /api/plsx-market 404 in 32ms
+ GET /api/plsx-market 404 in 29ms
+ GET /api/plsx-market 404 in 30ms
+ GET /api/plsx-market 404 in 30ms
+ GET /api/plsx-market 404 in 41ms
+ GET /api/plsx-market 404 in 29ms
+ GET /api/plsx-market 404 in 38ms
+ GET /api/plsx-market 404 in 32ms
+ GET /api/plsx-market 404 in 64ms
+ GET /api/plsx-market 404 in 34ms
+ GET /api/plsx-market 404 in 34ms
+ GET /api/plsx-market 404 in 39ms
+ GET /api/plsx-market 404 in 36ms
+ GET /api/plsx-market 404 in 34ms
+ GET /api/plsx-market 404 in 35ms
+ GET /api/plsx-market 404 in 33ms
+ GET /api/plsx-market 404 in 34ms
+ GET /api/plsx-market 404 in 27ms
+ GET /api/plsx-market 404 in 24ms
+ GET /api/plsx-market 404 in 34ms
+ GET /api/plsx-market 404 in 32ms
+ GET /api/plsx-market 404 in 30ms
+ GET /api/plsx-market 404 in 32ms
+ GET /api/plsx-market 404 in 31ms
+ GET /api/plsx-market 404 in 32ms
+ GET /api/plsx-market 404 in 32ms
+ GET /api/plsx-market 404 in 31ms
+ GET /api/plsx-market 404 in 32ms
+ GET /api/plsx-market 404 in 38ms
+ GET /api/plsx-market 404 in 22ms
+ GET /api/plsx-market 404 in 32ms
+ GET /api/plsx-market 404 in 21ms
+ GET /api/plsx-market 404 in 32ms
+ GET /api/plsx-market 404 in 20ms
+ GET /api/plsx-market 404 in 32ms
+ GET /api/plsx-market 404 in 33ms
+ GET /api/plsx-market 404 in 23ms
+ GET /api/plsx-market 404 in 36ms
+ GET /api/plsx-market 404 in 33ms
+ GET /api/plsx-market 404 in 33ms
+ GET /api/plsx-market 404 in 28ms
+ GET /api/plsx-market 404 in 32ms
+ GET /api/plsx-market 404 in 33ms
+ GET /api/plsx-market 404 in 29ms
+ GET /api/plsx-market 404 in 31ms
+ GET /api/plsx-market 404 in 54ms
+ GET /api/plsx-market 404 in 33ms
+ GET /api/plsx-market 404 in 32ms
+ GET /api/plsx-market 404 in 21ms
+ GET /api/plsx-market 404 in 30ms
+ GET /api/plsx-market 404 in 33ms
+ GET /api/plsx-market 404 in 31ms
+ GET /api/plsx-market 404 in 32ms
+ GET /api/plsx-market 404 in 31ms
+ GET /api/plsx-market 404 in 31ms
+ GET /api/plsx-market 404 in 32ms
+ GET /api/plsx-market 404 in 33ms
+ GET /api/plsx-market 404 in 30ms
+ GET /api/plsx-market 404 in 33ms
+ GET /api/plsx-market 404 in 31ms
+ GET /api/plsx-market 404 in 33ms
+ GET /api/plsx-market 404 in 29ms
+ GET /api/plsx-market 404 in 35ms
+ GET /api/plsx-market 404 in 32ms
+ GET /api/plsx-market 404 in 34ms
+ GET /api/plsx-market 404 in 31ms
+ GET /api/plsx-market 404 in 34ms
+ GET /api/plsx-market 404 in 32ms
+ GET /api/plsx-market 404 in 34ms
+ GET /api/plsx-market 404 in 32ms
+ GET /api/plsx-market 404 in 33ms
+ GET /api/plsx-market 404 in 30ms
+ GET /api/plsx-market 404 in 34ms
+ GET /api/plsx-market 404 in 29ms
+ GET /api/plsx-market 404 in 32ms
+ GET /api/plsx-market 404 in 32ms
+ GET /api/plsx-market 404 in 33ms
+ GET /api/plsx-market 404 in 41ms
+ GET /api/plsx-market 404 in 32ms
+ GET /api/plsx-market 404 in 40ms
+ GET /api/plsx-market 404 in 33ms
+ GET /api/plsx-market 404 in 32ms
+ GET /api/plsx-market 404 in 34ms
+ GET /api/plsx-market 404 in 35ms
+ GET /api/plsx-market 404 in 33ms
+ GET /api/plsx-market 404 in 32ms
+ GET /api/plsx-market 404 in 33ms
+ GET /api/plsx-market 404 in 39ms
+ GET /api/plsx-market 404 in 34ms
+ GET /api/plsx-market 404 in 33ms
+ GET /api/plsx-market 404 in 34ms
+ GET /api/plsx-market 404 in 33ms
+ GET /api/plsx-market 404 in 33ms
+ GET /api/plsx-market 404 in 30ms
+ GET /api/plsx-market 404 in 32ms
+ GET /api/plsx-market 404 in 30ms
+ GET /api/plsx-market 404 in 39ms
+ GET /api/plsx-market 404 in 31ms
+ GET /api/plsx-market 404 in 33ms
+ GET /api/plsx-market 404 in 31ms
+ GET /api/plsx-market 404 in 34ms
+ GET /api/plsx-market 404 in 31ms
+ GET /api/plsx-market 404 in 32ms
+ GET /api/plsx-market 404 in 36ms
+ GET /api/plsx-market 404 in 29ms
+ GET /api/plsx-market 404 in 35ms
+ GET /api/plsx-market 404 in 33ms
+ GET /api/plsx-market 404 in 30ms
+ GET /api/plsx-market 404 in 31ms
+ GET /api/plsx-market 404 in 32ms
+ GET /api/plsx-market 404 in 33ms
+ GET /api/plsx-market 404 in 43ms
+ GET /api/plsx-market 404 in 39ms
+ GET /api/plsx-market 404 in 52ms
+ GET /api/plsx-market 404 in 32ms
+ GET /api/plsx-market 404 in 31ms
+ GET /api/plsx-market 404 in 33ms
+ GET /api/plsx-market 404 in 30ms
+ GET /api/plsx-market 404 in 33ms
+ GET /api/plsx-market 404 in 38ms
+ GET /api/plsx-market 404 in 35ms
+ GET /api/plsx-market 404 in 23ms
+ GET /api/plsx-market 404 in 32ms
+ GET /api/plsx-market 404 in 34ms
+ GET /api/plsx-market 404 in 32ms
+ GET /api/plsx-market 404 in 26ms
+ GET /api/plsx-market 404 in 32ms
+ GET /api/plsx-market 404 in 30ms
+ GET /api/plsx-market 404 in 32ms
+ GET /api/plsx-market 404 in 38ms
+ GET /api/plsx-market 404 in 44ms
+ GET /api/plsx-market 404 in 30ms
+ GET /api/plsx-market 404 in 29ms
+ GET /api/plsx-market 404 in 30ms
+ GET /api/plsx-market 404 in 34ms
+ GET /api/plsx-market 404 in 32ms
+ GET /api/plsx-market 404 in 31ms
+ GET /api/plsx-market 404 in 46ms
+ GET /api/plsx-market 404 in 32ms
+ GET /api/plsx-market 404 in 42ms
+ GET /api/plsx-market 404 in 32ms
+ GET /api/plsx-market 404 in 29ms
+ GET /api/plsx-market 404 in 31ms
+ GET /api/plsx-market 404 in 32ms
+ GET /api/plsx-market 404 in 35ms
+ GET /api/plsx-market 404 in 33ms
+ GET /api/plsx-market 404 in 43ms
+ GET /api/plsx-market 404 in 42ms
+ GET /api/plsx-market 404 in 32ms
+ GET /api/plsx-market 404 in 33ms
+ GET /api/plsx-market 404 in 35ms
+ GET /api/plsx-market 404 in 57ms
+ GET /api/plsx-market 404 in 40ms
+ GET /api/plsx-market 404 in 49ms
+ GET /api/plsx-market 404 in 37ms
+ GET /api/plsx-market 404 in 33ms
+ GET /api/plsx-market 404 in 36ms
+ GET /api/plsx-market 404 in 32ms
+ GET /api/plsx-market 404 in 36ms
+ GET /api/plsx-market 404 in 33ms
+ GET /api/plsx-market 404 in 36ms
+ GET /api/plsx-market 404 in 35ms
+ GET /api/plsx-market 404 in 48ms
+ GET /api/plsx-market 404 in 45ms
+ GET /api/plsx-market 404 in 54ms
+ GET /api/plsx-market 404 in 30ms
+ GET /api/plsx-market 404 in 37ms
+ GET /api/plsx-market 404 in 25ms
+ GET /api/plsx-market 404 in 44ms
+ GET /api/plsx-market 404 in 39ms
+ GET /api/plsx-market 404 in 36ms
+ GET /api/plsx-market 404 in 40ms
+ GET /api/plsx-market 404 in 38ms
+ GET /api/plsx-market 404 in 33ms
+ GET /api/plsx-market 404 in 38ms
+ GET /api/plsx-market 404 in 31ms
+ GET /api/plsx-market 404 in 30ms
+ GET /api/plsx-market 404 in 23ms
+ GET /api/plsx-market 404 in 20ms
+ GET /api/plsx-market 404 in 21ms
+ GET /api/plsx-market 404 in 21ms
+ GET /api/plsx-market 404 in 32ms
+ GET /api/plsx-market 404 in 22ms
+ GET /api/plsx-market 404 in 67ms
+ GET /api/plsx-market 404 in 20ms
+ GET /api/plsx-market 404 in 20ms
+ GET /api/plsx-market 404 in 20ms
+ GET /api/plsx-market 404 in 31ms
+ GET /api/plsx-market 404 in 34ms
+ GET /api/plsx-market 404 in 28ms
+ GET /api/plsx-market 404 in 25ms
+ GET /api/plsx-market 404 in 46ms
+ GET /api/plsx-market 404 in 30ms
+ GET /api/plsx-market 404 in 32ms
+ GET /api/plsx-market 404 in 23ms
+ GET /api/plsx-market 404 in 21ms
+ GET /api/plsx-market 404 in 47ms
+ GET /api/plsx-market 404 in 31ms
+ GET /api/plsx-market 404 in 36ms
+ GET /api/plsx-market 404 in 35ms
+ GET /api/plsx-market 404 in 22ms
+ GET /api/plsx-market 404 in 47ms
+ GET /api/plsx-market 404 in 22ms
+ GET /api/plsx-market 404 in 26ms
+ GET /api/plsx-market 404 in 69ms
+ GET /api/plsx-market 404 in 71ms
+ GET /api/plsx-market 404 in 97ms
+ GET /api/plsx-market 404 in 49ms
+ GET / 200 in 55ms
+ GET /api/plsx-market 404 in 41ms
+ GET /api/plsx-market 404 in 68ms
+ GET /api/plsx-market 404 in 27ms
+ GET /api/plsx-market 404 in 32ms
+ GET /api/plsx-market 404 in 33ms
+ GET /api/plsx-market 404 in 29ms
+ GET /api/plsx-market 404 in 29ms
+ GET /api/plsx-market 404 in 32ms
+ GET /api/plsx-market 404 in 41ms
+ GET /api/plsx-market 404 in 29ms
+ GET /api/plsx-market 404 in 20ms
+ GET /api/plsx-market 404 in 41ms
+ GET /api/plsx-market 404 in 28ms
+ GET /api/plsx-market 404 in 82ms
+ GET /api/plsx-market 404 in 30ms
+ GET /api/plsx-market 404 in 33ms
+ GET /api/plsx-market 404 in 28ms
+ GET /api/plsx-market 404 in 36ms
+ GET /api/plsx-market 404 in 29ms
+ GET /api/plsx-market 404 in 29ms
+ GET /api/plsx-market 404 in 31ms
+ GET /api/plsx-market 404 in 31ms
+ GET /api/plsx-market 404 in 25ms
+ GET /api/plsx-market 404 in 50ms
+ GET /api/plsx-market 404 in 40ms
+ GET /api/plsx-market 404 in 35ms
+ GET /api/plsx-market 404 in 25ms
+ GET /api/plsx-market 404 in 35ms
+ GET /api/plsx-market 404 in 52ms
+ GET /api/plsx-market 404 in 24ms
+ GET /api/plsx-market 404 in 33ms
+ GET /api/plsx-market 404 in 57ms
+ GET /api/plsx-market 404 in 32ms
+ GET /api/plsx-market 404 in 38ms
+ GET /api/plsx-market 404 in 22ms
+ GET /api/plsx-market 404 in 35ms
+ GET /api/plsx-market 404 in 64ms
+ GET /api/plsx-market 404 in 33ms
+ GET /api/plsx-market 404 in 30ms
+ GET /api/plsx-market 404 in 41ms
+ GET /api/plsx-market 404 in 42ms
+ GET /api/plsx-market 404 in 87ms
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `next dev -p 3000`[39m
+   ▲ Next.js 15.3.5
+   - Local:        http://localhost:3000
+   - Network:      http://192.168.1.194:3000
+
+ ✓ Starting...
+ ✓ Ready in 1399ms
+ ○ Compiling / ...
+ ✓ Compiled / in 1649ms (1850 modules)
+ GET / 200 in 2110ms
+ ✓ Compiled /_not-found in 276ms (1854 modules)
+ GET /api/plsx-market 404 in 381ms
+ GET / 200 in 112ms
+ GET /api/plsx-market 404 in 40ms
+ GET / 200 in 190ms
+ GET /api/plsx-market 404 in 25ms
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `next dev -p 3000`[39m
+[32m[nodemon] still waiting for 1 sub-process to finish...[39m
+   ▲ Next.js 15.3.5
+   - Local:        http://localhost:3000
+   - Network:      http://192.168.1.194:3000
+
+ ✓ Starting...
+ ✓ Ready in 1269ms
+ ○ Compiling /_not-found ...
+ ✓ Compiled /_not-found in 1585ms (1840 modules)
+ GET /api/plsx-market 404 in 1856ms
+ GET / 200 in 1904ms
+ GET /api/plsx-market 404 in 46ms
+ GET /api/plsx-market 404 in 37ms
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `next dev -p 3000`[39m
+[32m[nodemon] still waiting for 1 sub-process to finish...[39m
+   ▲ Next.js 15.3.5
+   - Local:        http://localhost:3000
+   - Network:      http://192.168.1.194:3000
+
+ ✓ Starting...
+ ✓ Ready in 1292ms
+ ○ Compiling /_not-found ...
+ ✓ Compiled /_not-found in 922ms (745 modules)
+ GET /api/plsx-market 404 in 1075ms
+ GET /api/plsx-market 404 in 46ms
+ GET /api/plsx-market 404 in 28ms
+ GET /api/plsx-market 404 in 42ms
+ GET /api/plsx-market 404 in 30ms
+ GET /api/plsx-market 404 in 44ms
+ GET /api/plsx-market 404 in 39ms
